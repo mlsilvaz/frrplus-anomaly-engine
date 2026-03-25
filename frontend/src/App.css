@@ -1,42 +1,148 @@
-#root {
-  max-width: 1280px;
+.app-shell {
+  max-width: 900px;
   margin: 0 auto;
   padding: 2rem;
-  text-align: center;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
 }
 
-.logo {
-  height: 6em;
-  padding: 1.5em;
-  will-change: filter;
-  transition: filter 300ms;
-}
-.logo:hover {
-  filter: drop-shadow(0 0 2em #646cffaa);
-}
-.logo.react:hover {
-  filter: drop-shadow(0 0 2em #61dafbaa);
+.page-header {
+  margin-bottom: 2rem;
 }
 
-@keyframes logo-spin {
-  from {
-    transform: rotate(0deg);
+.page-header h1 {
+  margin: 0 0 0.5rem;
+  font-size: 2rem;
+  line-height: 1.2;
+}
+
+.page-header p {
+  margin: 0;
+  color: #555;
+}
+
+.panel-stack {
+  display: grid;
+  gap: 2rem;
+}
+
+.panel {
+  border: 1px solid #ddd;
+  border-radius: 12px;
+  padding: 1.5rem;
+  background: #fff;
+}
+
+.panel h2 {
+  margin-top: 0;
+  margin-bottom: 0.75rem;
+  font-size: 1.25rem;
+}
+
+.panel-description {
+  margin: 0;
+  color: #666;
+}
+
+.form-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1rem;
+  margin-top: 1rem;
+}
+
+.field-group {
+  display: grid;
+  gap: 0.25rem;
+}
+
+.field-group input,
+.batch-textarea {
+  width: 100%;
+  box-sizing: border-box;
+  padding: 0.6rem;
+  border: 1px solid #cfcfcf;
+  border-radius: 8px;
+  font: inherit;
+}
+
+.batch-textarea {
+  margin-top: 1rem;
+  font-family: "Consolas", "Courier New", monospace;
+  resize: vertical;
+}
+
+.action-button {
+  margin-top: 1rem;
+  padding: 0.6rem 1.4rem;
+  border: none;
+  border-radius: 999px;
+  background: #1d4ed8;
+  color: #fff;
+}
+
+.action-button:disabled {
+  cursor: not-allowed;
+  opacity: 0.7;
+}
+
+.error-message {
+  margin-top: 1rem;
+  color: #b42318;
+}
+
+.result-card {
+  margin-top: 1.5rem;
+  padding: 1rem;
+  border-radius: 8px;
+}
+
+.result-card-ok {
+  background: #e5ffe9;
+}
+
+.result-card-alert {
+  background: #ffe5e5;
+}
+
+.batch-results {
+  margin-top: 1.5rem;
+}
+
+.batch-count {
+  margin-bottom: 0.5rem;
+}
+
+.results-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.9rem;
+}
+
+.results-table th,
+.results-table td {
+  padding: 0.4rem;
+  text-align: left;
+  border-bottom: 1px solid #eee;
+}
+
+.results-table th {
+  border-bottom-color: #ccc;
+}
+
+.results-row-alert {
+  background: #ffecec;
+}
+
+.results-features {
+  font-family: "Consolas", "Courier New", monospace;
+}
+
+@media (max-width: 720px) {
+  .app-shell {
+    padding: 1rem;
   }
-  to {
-    transform: rotate(360deg);
+
+  .form-grid {
+    grid-template-columns: 1fr;
   }
-}
-
-@media (prefers-reduced-motion: no-preference) {
-  a:nth-of-type(2) .logo {
-    animation: logo-spin infinite 20s linear;
-  }
-}
-
-.card {
-  padding: 2em;
-}
-
-.read-the-docs {
-  color: #888;
 }
